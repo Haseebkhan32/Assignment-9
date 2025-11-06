@@ -1,0 +1,54 @@
+.bg-pruple {
+    background-color: #9929FB;
+}
+
+.bg-pruple-light {
+    background-color: #F6EBFE;
+}
+
+.text-pruple-color {
+    color: #9929FB;
+}
+
+li:hover {
+    color: #9929FB;
+    background-color: #3632392d;
+}
+
+.hover:hover {
+    background-color: #9929FB;
+    color: white;
+}
+.backdark-p{
+    background-color: #101828;
+}
+.bg-dark-white{
+    background-color:#F0F1F3;
+}
+.marquee-container {
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: scroll-left 20s linear infinite;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .footer-color{
+        background-color: #2A3749;
+    }
+    .no-outline {
+  outline: none !important;
+  box-shadow: none !important;
+}
+.tra{
+    transform: translate(-50%,-50%);
+}
+.width-px {
+    width: 330px
+}
